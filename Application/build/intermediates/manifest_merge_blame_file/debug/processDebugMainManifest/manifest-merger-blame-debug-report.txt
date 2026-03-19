@@ -1,0 +1,264 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.android.bluetoothlegatt"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-feature
+11-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:8:5-10:35
+12        android:name="android.hardware.bluetooth_le"
+12-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:9:9-53
+13        android:required="true" />
+13-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:10:9-32
+14
+15    <uses-permission android:name="android.permission.BLUETOOTH" />
+15-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:12:5-68
+15-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:12:22-65
+16    <uses-permission android:name="android.permission.BLUETOOTH_ADMIN" />
+16-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:13:5-74
+16-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:13:22-71
+17    <uses-permission android:name="android.permission.BLUETOOTH_SCAN" />
+17-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:14:5-73
+17-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:14:22-70
+18    <uses-permission android:name="android.permission.BLUETOOTH_CONNECT" />
+18-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:15:5-76
+18-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:15:22-73
+19    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+19-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:16:5-79
+19-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:16:22-76
+20    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+20-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:17:5-81
+20-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:17:22-78
+21    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+21-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:18:5-81
+21-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:18:22-78
+22    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+22-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:19:5-80
+22-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:19:22-77
+23    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE" />
+23-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:20:5-81
+23-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:20:22-79
+24    <uses-permission android:name="android.permission.CAMERA" />
+24-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:21:5-65
+24-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:21:22-62
+25
+26    <uses-feature
+26-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:22:5-83
+27        android:name="android.hardware.camera"
+27-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:22:19-57
+28        android:required="true" />
+28-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:22:58-81
+29    <uses-feature
+29-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:23:5-94
+30        android:name="android.hardware.camera.autofocus"
+30-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:23:19-67
+31        android:required="false" />
+31-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:23:68-92
+32    <uses-feature
+32-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+33        android:name="android.hardware.camera.front"
+33-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+34        android:required="false" />
+34-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+35    <uses-feature
+35-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+36        android:name="android.hardware.camera.flash"
+36-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+37        android:required="false" />
+37-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+38    <uses-feature
+38-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+39        android:name="android.hardware.screen.landscape"
+39-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+40        android:required="false" />
+40-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+41    <uses-feature
+41-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+42        android:name="android.hardware.wifi"
+42-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+43        android:required="false" />
+43-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+44
+45    <permission
+45-->[androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
+46        android:name="com.example.android.bluetoothlegatt.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+46-->[androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
+47        android:protectionLevel="signature" />
+47-->[androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
+48
+49    <uses-permission android:name="com.example.android.bluetoothlegatt.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+49-->[androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
+49-->[androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
+50
+51    <application
+51-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:27:5-78:19
+52        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+52-->[androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:28:18-86
+53        android:debuggable="true"
+54        android:extractNativeLibs="false"
+55        android:icon="@mipmap/ic_launcher"
+55-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:29:9-43
+56        android:label="VALVE TOOL"
+56-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:30:9-35
+57        android:requestLegacyExternalStorage="true"
+57-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:32:9-52
+58        android:theme="@android:style/Theme.Holo.Light" >
+58-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:31:9-56
+59        <activity
+59-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:34:9-40:20
+60            android:name="com.example.android.bluetoothlegatt.DebugWindow"
+60-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:35:13-40
+61            android:exported="true"
+61-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:38:13-36
+62            android:theme="@style/Theme.AppCompat.Light" >
+62-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:36:13-57
+63        </activity>
+64        <activity
+64-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:42:9-52:20
+65            android:name="com.example.android.bluetoothlegatt.DeviceScanActivity"
+65-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:43:13-47
+66            android:exported="true" >
+66-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:45:13-36
+67            <intent-filter>
+67-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:47:13-50:29
+68                <action android:name="android.intent.action.MAIN" />
+68-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:48:17-69
+68-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:48:25-66
+69
+70                <category android:name="android.intent.category.LAUNCHER" />
+70-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:49:17-77
+70-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:49:27-74
+71            </intent-filter>
+72        </activity>
+73        <activity
+73-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:54:9-57:72
+74            android:name="com.example.android.bluetoothlegatt.CustomCaptureActivity"
+74-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:55:13-50
+75            android:exported="false"
+75-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:56:13-37
+76            android:theme="@style/Theme.AppCompat.Light.NoActionBar" />
+76-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:57:13-69
+77        <activity
+77-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:60:9-61:57
+78            android:name="com.example.android.bluetoothlegatt.DeviceControlActivity"
+78-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:60:19-56
+79            android:windowSoftInputMode="adjustResize" />
+79-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:61:13-55
+80
+81        <service
+81-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:64:9-66:38
+82            android:name="com.example.android.bluetoothlegatt.BluetoothLeService"
+82-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:65:13-47
+83            android:enabled="true" />
+83-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:66:13-35
+84
+85        <receiver
+85-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:68:9-76:20
+86            android:name="com.example.android.bluetoothlegatt.mGattUpdateReceiver"
+86-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:68:19-54
+87            android:exported="true" >
+87-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:69:13-36
+88            <intent-filter>
+88-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:70:13-75:29
+89                <action android:name="com.example.android.bluetoothlegatt.ACTION_GATT_CONNECTED" />
+89-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:71:17-99
+89-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:71:25-97
+90                <action android:name="com.example.android.bluetoothlegatt.ACTION_GATT_DISCONNECTED" />
+90-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:72:17-102
+90-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:72:25-100
+91                <action android:name="com.example.android.bluetoothlegatt.ACTION_GATT_SERVICES_DISCOVERED" />
+91-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:73:17-109
+91-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:73:25-107
+92                <action android:name="com.example.android.bluetoothlegatt.ACTION_DATA_AVAILABLE" />
+92-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:74:17-99
+92-->D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:74:25-97
+93            </intent-filter>
+94        </receiver>
+95
+96        <activity
+96-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+97            android:name="com.journeyapps.barcodescanner.CaptureActivity"
+97-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74
+98            android:clearTaskOnLaunch="true"
+98-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+99            android:screenOrientation="sensorLandscape"
+99-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
+100            android:stateNotNeeded="true"
+100-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+101            android:theme="@style/zxing_CaptureTheme"
+101-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+102            android:windowSoftInputMode="stateAlwaysHidden" />
+102-->[com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+103
+104        <provider
+104-->[androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+105            android:name="androidx.startup.InitializationProvider"
+105-->[androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+106            android:authorities="com.example.android.bluetoothlegatt.androidx-startup"
+106-->[androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+107            android:exported="false" >
+107-->[androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+108            <meta-data
+108-->[androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+109                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+109-->[androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+110                android:value="androidx.startup" />
+110-->[androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+111            <meta-data
+111-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\1da2be6168d5f318c112b0e03680b753\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+112                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+112-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\1da2be6168d5f318c112b0e03680b753\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+113                android:value="androidx.startup" />
+113-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\1da2be6168d5f318c112b0e03680b753\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+114            <meta-data
+114-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+115                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+115-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+116                android:value="androidx.startup" />
+116-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+117        </provider>
+118
+119        <receiver
+119-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+120            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+120-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+121            android:directBootAware="false"
+121-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+122            android:enabled="true"
+122-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+123            android:exported="true"
+123-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+124            android:permission="android.permission.DUMP" >
+124-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+125            <intent-filter>
+125-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+126                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+126-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+127            </intent-filter>
+128            <intent-filter>
+128-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+129                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+129-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+129-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+130            </intent-filter>
+131            <intent-filter>
+131-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+132                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+132-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+132-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+133            </intent-filter>
+134            <intent-filter>
+134-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+135                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+135-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+135-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+136            </intent-filter>
+137        </receiver>
+138    </application>
+139
+140</manifest>

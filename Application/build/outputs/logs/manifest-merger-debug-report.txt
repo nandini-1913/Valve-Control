@@ -1,0 +1,479 @@
+-- Merging decision tree log ---
+manifest
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:2:1-80:12
+INJECTED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:2:1-80:12
+INJECTED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:2:1-80:12
+INJECTED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:2:1-80:12
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\8aa99d19b80017d04a115e6673ea22ab\transformed\material-1.13.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\706c481b8f072a3c4d5b4b0dc2ce3fda\transformed\constraintlayout-2.2.1\AndroidManifest.xml:2:1-9:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\ad043e5c69efa75cc7a89ec3dab67adf\transformed\jetified-appcompat-resources-1.7.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\fbd7445b56e5970cce7dffb7ed61f7d9\transformed\appcompat-1.7.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\a1fa2f977dcfb80f05600742360569b8\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\de5615b8f02f0647abc133bbb9c9b548\transformed\cardview-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\42741fb0147ce930faee240d8ba628a7\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\dell\.gradle\caches\8.14.3\transforms\20ea9667d59351044290e112be6ab94a\transformed\fragment-1.5.4\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.12.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\8a1f1065eb40f6a028191c224cfcbb92\transformed\jetified-activity-1.12.1\AndroidManifest.xml:17:1-22:12
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:17:1-56:12
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\c8907667239855b6d7b93467465db289\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\bca30ce26837d2760ec4c7266c1098c3\transformed\cursoradapter-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\3b48966c0de09daa23e54deb99fd0162\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.media:media:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\2ef9b93d664dc0ddba7b2cc11e222ab8\transformed\media-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\5000d79453402c56850862345c722905\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\f4ba81746651e8d30bf7e72a3028102d\transformed\drawerlayout-1.1.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\6fe4a06404dc1266d5d109df74331b9c\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\eeb0e21c8d7b2904815fdb6d10fcc350\transformed\transition-1.5.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\2b8a91a56aad8c95318caff1145c0075\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\cad0ec10f97b2861a8b7226dce93c0ba\transformed\recyclerview-1.2.1\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\6867e656ef3af4715068d21337d869bc\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\0261456b2cf682810220a0c7ffd27950\transformed\vectordrawable-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\614155af05e6b12587929a46a4702f78\transformed\jetified-graphics-shapes-release\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.core:core-ktx:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\7dd8a94c801fe87900a3225cb7ccb729\transformed\jetified-core-ktx-1.16.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\2b1e94c04eaadbdeeb189f74b00ce5d8\transformed\loader-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\3a20c115fef60b17bf06d5379de9bf9c\transformed\viewpager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\c027bdd19c597d2f2b19acee29c580a5\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\c72aac19b312ce7d71f15d29c16bf0e8\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ed49038aeec2a37bf8fcf3e043cb5b03\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\a8c9f6dfda2e534229f2f4f73cce3968\transformed\customview-1.1.0\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\d022f9a330b512238a44ab4184470464\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\1da2be6168d5f318c112b0e03680b753\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\871d7a337fc8db709a5f3f88ca346d37\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\7e2de21787cd835c55b6b2a2f0640145\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\3fdbdd98c8451f41bcf2c8ec48e13fca\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\87bb89af1e63b7d468d0cbdc5ce3561b\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\dca1f26a2881bb2713e1bee2fed52d34\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\8ca0e4f4c74759bb6d561f6110e92b74\transformed\interpolator-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\58fec9ff54caf334e08a67068cf6558a\transformed\documentfile-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f9dccb83a8fc3329cb1c840d0095a4d7\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\419aff9e462339e05b637f16d8817104\transformed\print-1.0.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\f02e1771b6c0d2e6a2649fe458a7c536\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\f995b355d5d0c6222f910d896184c574\transformed\jetified-navigationevent\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\bc5e504571a3875946d126f53e0def97\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\175c284dff60d112136ff95bda166917\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\8580a0dc1dcd67471ed470bbb2bde1e0\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\31b45bcf551e9b4d64330234abdcea00\transformed\jetified-core-viewtree-1.0.0\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\36a0471415f5146551844dbdd29120d4\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\0f5063eef3e3b57efff2c1065a54b806\transformed\jetified-runtime-annotation\AndroidManifest.xml:2:1-7:12
+MERGED from [com.github.SUPERCILEX.poi-android:proguard:3.17] C:\Users\dell\.gradle\caches\8.14.3\transforms\1a61042e534ecd6de75b1d82badc22e6\transformed\jetified-proguard-3.17\AndroidManifest.xml:2:1-12:12
+	package
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:5:5-50
+		INJECTED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml
+	android:versionName
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:6:5-30
+		INJECTED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml
+	xmlns:tools
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:3:5-51
+	xmlns:android
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:2:11-69
+	android:versionCode
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:4:5-28
+		INJECTED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml
+uses-feature#android.hardware.bluetooth_le
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:8:5-10:35
+	android:required
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:10:9-32
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:9:9-53
+uses-permission#android.permission.BLUETOOTH
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:12:5-68
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:12:22-65
+uses-permission#android.permission.BLUETOOTH_ADMIN
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:13:5-74
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:13:22-71
+uses-permission#android.permission.BLUETOOTH_SCAN
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:14:5-73
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:14:22-70
+uses-permission#android.permission.BLUETOOTH_CONNECT
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:15:5-76
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:15:22-73
+uses-permission#android.permission.ACCESS_FINE_LOCATION
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:16:5-79
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:16:22-76
+uses-permission#android.permission.ACCESS_COARSE_LOCATION
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:17:5-81
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:17:22-78
+uses-permission#android.permission.WRITE_EXTERNAL_STORAGE
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:18:5-81
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:18:22-78
+uses-permission#android.permission.READ_EXTERNAL_STORAGE
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:19:5-80
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:19:22-77
+uses-permission#android.permission.MANAGE_EXTERNAL_STORAGE
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:20:5-81
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:20:22-79
+uses-permission#android.permission.CAMERA
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:21:5-65
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:22:5-65
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:22:5-65
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:21:22-62
+uses-feature#android.hardware.camera
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:22:5-83
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:25:5-27:36
+	android:required
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:22:58-81
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:22:19-57
+uses-feature#android.hardware.camera.autofocus
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:23:5-94
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:33:5-35:36
+	android:required
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:23:68-92
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:23:19-67
+application
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:27:5-78:19
+INJECTED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:27:5-78:19
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\8aa99d19b80017d04a115e6673ea22ab\transformed\material-1.13.0\AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\8aa99d19b80017d04a115e6673ea22ab\transformed\material-1.13.0\AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\706c481b8f072a3c4d5b4b0dc2ce3fda\transformed\constraintlayout-2.2.1\AndroidManifest.xml:7:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\706c481b8f072a3c4d5b4b0dc2ce3fda\transformed\constraintlayout-2.2.1\AndroidManifest.xml:7:5-20
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:46:5-54:19
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:46:5-54:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:28:5-89
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\1da2be6168d5f318c112b0e03680b753\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\1da2be6168d5f318c112b0e03680b753\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\f02e1771b6c0d2e6a2649fe458a7c536\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\f02e1771b6c0d2e6a2649fe458a7c536\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\bc5e504571a3875946d126f53e0def97\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\bc5e504571a3875946d126f53e0def97\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:24:5-25:19
+	android:extractNativeLibs
+		INJECTED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml
+	android:requestLegacyExternalStorage
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:32:9-52
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:28:18-86
+	android:label
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:30:9-35
+	android:icon
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:29:9-43
+	android:theme
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:31:9-56
+activity#com.example.android.bluetoothlegatt.DebugWindow
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:34:9-40:20
+	android:exported
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:38:13-36
+	android:theme
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:36:13-57
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:35:13-40
+activity#com.example.android.bluetoothlegatt.DeviceScanActivity
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:42:9-52:20
+	android:exported
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:45:13-36
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:43:13-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:47:13-50:29
+action#android.intent.action.MAIN
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:48:17-69
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:48:25-66
+category#android.intent.category.LAUNCHER
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:49:17-77
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:49:27-74
+activity#com.example.android.bluetoothlegatt.CustomCaptureActivity
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:54:9-57:72
+	android:exported
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:56:13-37
+	android:theme
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:57:13-69
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:55:13-50
+activity#com.example.android.bluetoothlegatt.DeviceControlActivity
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:60:9-61:57
+	android:windowSoftInputMode
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:61:13-55
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:60:19-56
+service#com.example.android.bluetoothlegatt.BluetoothLeService
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:64:9-66:38
+	android:enabled
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:66:13-35
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:65:13-47
+receiver#com.example.android.bluetoothlegatt.mGattUpdateReceiver
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:68:9-76:20
+	android:exported
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:69:13-36
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:68:19-54
+intent-filter#action:name:com.example.android.bluetoothlegatt.ACTION_DATA_AVAILABLE+action:name:com.example.android.bluetoothlegatt.ACTION_GATT_CONNECTED+action:name:com.example.android.bluetoothlegatt.ACTION_GATT_DISCONNECTED+action:name:com.example.android.bluetoothlegatt.ACTION_GATT_SERVICES_DISCOVERED
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:70:13-75:29
+action#com.example.android.bluetoothlegatt.ACTION_GATT_CONNECTED
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:71:17-99
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:71:25-97
+action#com.example.android.bluetoothlegatt.ACTION_GATT_DISCONNECTED
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:72:17-102
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:72:25-100
+action#com.example.android.bluetoothlegatt.ACTION_GATT_SERVICES_DISCOVERED
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:73:17-109
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:73:25-107
+action#com.example.android.bluetoothlegatt.ACTION_DATA_AVAILABLE
+ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:74:17-99
+	android:name
+		ADDED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml:74:25-97
+uses-sdk
+INJECTED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml
+INJECTED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\8aa99d19b80017d04a115e6673ea22ab\transformed\material-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.13.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\8aa99d19b80017d04a115e6673ea22ab\transformed\material-1.13.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\706c481b8f072a3c4d5b4b0dc2ce3fda\transformed\constraintlayout-2.2.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.2.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\706c481b8f072a3c4d5b4b0dc2ce3fda\transformed\constraintlayout-2.2.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\ad043e5c69efa75cc7a89ec3dab67adf\transformed\jetified-appcompat-resources-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\ad043e5c69efa75cc7a89ec3dab67adf\transformed\jetified-appcompat-resources-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\fbd7445b56e5970cce7dffb7ed61f7d9\transformed\appcompat-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\fbd7445b56e5970cce7dffb7ed61f7d9\transformed\appcompat-1.7.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\a1fa2f977dcfb80f05600742360569b8\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-v4:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\a1fa2f977dcfb80f05600742360569b8\transformed\legacy-support-v4-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\de5615b8f02f0647abc133bbb9c9b548\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\de5615b8f02f0647abc133bbb9c9b548\transformed\cardview-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\42741fb0147ce930faee240d8ba628a7\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager2:viewpager2:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\42741fb0147ce930faee240d8ba628a7\transformed\jetified-viewpager2-1.0.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\dell\.gradle\caches\8.14.3\transforms\20ea9667d59351044290e112be6ab94a\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] C:\Users\dell\.gradle\caches\8.14.3\transforms\20ea9667d59351044290e112be6ab94a\transformed\fragment-1.5.4\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.12.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\8a1f1065eb40f6a028191c224cfcbb92\transformed\jetified-activity-1.12.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.12.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\8a1f1065eb40f6a028191c224cfcbb92\transformed\jetified-activity-1.12.1\AndroidManifest.xml:20:5-44
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:20:5-44
+MERGED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\c8907667239855b6d7b93467465db289\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-ui:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\c8907667239855b6d7b93467465db289\transformed\legacy-support-core-ui-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\bca30ce26837d2760ec4c7266c1098c3\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\bca30ce26837d2760ec4c7266c1098c3\transformed\cursoradapter-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\3b48966c0de09daa23e54deb99fd0162\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\3b48966c0de09daa23e54deb99fd0162\transformed\jetified-emoji2-views-helper-1.3.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.media:media:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\2ef9b93d664dc0ddba7b2cc11e222ab8\transformed\media-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.media:media:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\2ef9b93d664dc0ddba7b2cc11e222ab8\transformed\media-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\5000d79453402c56850862345c722905\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\5000d79453402c56850862345c722905\transformed\legacy-support-core-utils-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\f4ba81746651e8d30bf7e72a3028102d\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\f4ba81746651e8d30bf7e72a3028102d\transformed\drawerlayout-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\6fe4a06404dc1266d5d109df74331b9c\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\6fe4a06404dc1266d5d109df74331b9c\transformed\coordinatorlayout-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\eeb0e21c8d7b2904815fdb6d10fcc350\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\eeb0e21c8d7b2904815fdb6d10fcc350\transformed\transition-1.5.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\2b8a91a56aad8c95318caff1145c0075\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\2b8a91a56aad8c95318caff1145c0075\transformed\dynamicanimation-1.1.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\cad0ec10f97b2861a8b7226dce93c0ba\transformed\recyclerview-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.recyclerview:recyclerview:1.2.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\cad0ec10f97b2861a8b7226dce93c0ba\transformed\recyclerview-1.2.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\6867e656ef3af4715068d21337d869bc\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\6867e656ef3af4715068d21337d869bc\transformed\vectordrawable-animated-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\0261456b2cf682810220a0c7ffd27950\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\0261456b2cf682810220a0c7ffd27950\transformed\vectordrawable-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\614155af05e6b12587929a46a4702f78\transformed\jetified-graphics-shapes-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.graphics:graphics-shapes-android:1.0.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\614155af05e6b12587929a46a4702f78\transformed\jetified-graphics-shapes-release\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\7dd8a94c801fe87900a3225cb7ccb729\transformed\jetified-core-ktx-1.16.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\7dd8a94c801fe87900a3225cb7ccb729\transformed\jetified-core-ktx-1.16.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\2b1e94c04eaadbdeeb189f74b00ce5d8\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\2b1e94c04eaadbdeeb189f74b00ce5d8\transformed\loader-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\3a20c115fef60b17bf06d5379de9bf9c\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\3a20c115fef60b17bf06d5379de9bf9c\transformed\viewpager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\c027bdd19c597d2f2b19acee29c580a5\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.slidingpanelayout:slidingpanelayout:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\c027bdd19c597d2f2b19acee29c580a5\transformed\slidingpanelayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\c72aac19b312ce7d71f15d29c16bf0e8\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.swiperefreshlayout:swiperefreshlayout:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\c72aac19b312ce7d71f15d29c16bf0e8\transformed\swiperefreshlayout-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ed49038aeec2a37bf8fcf3e043cb5b03\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.asynclayoutinflater:asynclayoutinflater:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ed49038aeec2a37bf8fcf3e043cb5b03\transformed\asynclayoutinflater-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\a8c9f6dfda2e534229f2f4f73cce3968\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\a8c9f6dfda2e534229f2f4f73cce3968\transformed\customview-1.1.0\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\d022f9a330b512238a44ab4184470464\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\d022f9a330b512238a44ab4184470464\transformed\lifecycle-viewmodel-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\1da2be6168d5f318c112b0e03680b753\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\1da2be6168d5f318c112b0e03680b753\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\871d7a337fc8db709a5f3f88ca346d37\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\871d7a337fc8db709a5f3f88ca346d37\transformed\lifecycle-livedata-core-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\7e2de21787cd835c55b6b2a2f0640145\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\7e2de21787cd835c55b6b2a2f0640145\transformed\lifecycle-livedata-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\3fdbdd98c8451f41bcf2c8ec48e13fca\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\3fdbdd98c8451f41bcf2c8ec48e13fca\transformed\lifecycle-runtime-2.6.2\AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\87bb89af1e63b7d468d0cbdc5ce3561b\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\87bb89af1e63b7d468d0cbdc5ce3561b\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\dca1f26a2881bb2713e1bee2fed52d34\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\dca1f26a2881bb2713e1bee2fed52d34\transformed\jetified-savedstate-1.2.1\AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:21:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\8ca0e4f4c74759bb6d561f6110e92b74\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\8ca0e4f4c74759bb6d561f6110e92b74\transformed\interpolator-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\58fec9ff54caf334e08a67068cf6558a\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\58fec9ff54caf334e08a67068cf6558a\transformed\documentfile-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f9dccb83a8fc3329cb1c840d0095a4d7\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f9dccb83a8fc3329cb1c840d0095a4d7\transformed\localbroadcastmanager-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\419aff9e462339e05b637f16d8817104\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\419aff9e462339e05b637f16d8817104\transformed\print-1.0.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\f02e1771b6c0d2e6a2649fe458a7c536\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\f02e1771b6c0d2e6a2649fe458a7c536\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\f995b355d5d0c6222f910d896184c574\transformed\jetified-navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigationevent:navigationevent-android:1.0.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\f995b355d5d0c6222f910d896184c574\transformed\jetified-navigationevent\AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\bc5e504571a3875946d126f53e0def97\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\bc5e504571a3875946d126f53e0def97\transformed\versionedparcelable-1.1.1\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\175c284dff60d112136ff95bda166917\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.tracing:tracing:1.2.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\175c284dff60d112136ff95bda166917\transformed\jetified-tracing-1.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\8580a0dc1dcd67471ed470bbb2bde1e0\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\8580a0dc1dcd67471ed470bbb2bde1e0\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\31b45bcf551e9b4d64330234abdcea00\transformed\jetified-core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-viewtree:1.0.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\31b45bcf551e9b4d64330234abdcea00\transformed\jetified-core-viewtree-1.0.0\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\36a0471415f5146551844dbdd29120d4\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\36a0471415f5146551844dbdd29120d4\transformed\jetified-annotation-experimental-1.4.1\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\0f5063eef3e3b57efff2c1065a54b806\transformed\jetified-runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-annotation-android:1.9.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\0f5063eef3e3b57efff2c1065a54b806\transformed\jetified-runtime-annotation\AndroidManifest.xml:5:5-44
+MERGED from [com.github.SUPERCILEX.poi-android:proguard:3.17] C:\Users\dell\.gradle\caches\8.14.3\transforms\1a61042e534ecd6de75b1d82badc22e6\transformed\jetified-proguard-3.17\AndroidManifest.xml:8:5-10:41
+MERGED from [com.github.SUPERCILEX.poi-android:proguard:3.17] C:\Users\dell\.gradle\caches\8.14.3\transforms\1a61042e534ecd6de75b1d82badc22e6\transformed\jetified-proguard-3.17\AndroidManifest.xml:8:5-10:41
+	android:targetSdkVersion
+		INJECTED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\AndroidManifest.xml
+uses-feature#android.hardware.camera.front
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:28:5-30:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:30:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:29:9-53
+uses-feature#android.hardware.camera.flash
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:36:5-38:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:38:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:37:9-53
+uses-feature#android.hardware.screen.landscape
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:39:5-41:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:41:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:40:9-57
+uses-feature#android.hardware.wifi
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:42:5-44:36
+	android:required
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:44:9-33
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:43:9-45
+activity#com.journeyapps.barcodescanner.CaptureActivity
+ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:47:9-53:63
+	android:screenOrientation
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:50:13-56
+	android:clearTaskOnLaunch
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:49:13-45
+	android:stateNotNeeded
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:51:13-42
+	android:windowSoftInputMode
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:53:13-60
+	android:theme
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:52:13-54
+	android:name
+		ADDED from [com.journeyapps:zxing-android-embedded:4.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\AndroidManifest.xml:48:13-74
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\1da2be6168d5f318c112b0e03680b753\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\1da2be6168d5f318c112b0e03680b753\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\f02e1771b6c0d2e6a2649fe458a7c536\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] C:\Users\dell\.gradle\caches\8.14.3\transforms\f02e1771b6c0d2e6a2649fe458a7c536\transformed\jetified-startup-runtime-1.1.1\AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
+permission#com.example.android.bluetoothlegatt.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
+uses-permission#com.example.android.bluetoothlegatt.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.16.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\1da2be6168d5f318c112b0e03680b753\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\1da2be6168d5f318c112b0e03680b753\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\dell\.gradle\caches\8.14.3\transforms\1da2be6168d5f318c112b0e03680b753\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\AndroidManifest.xml:50:25-92

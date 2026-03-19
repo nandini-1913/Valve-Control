@@ -1,0 +1,4 @@
+com.example.android.bluetoothlegatt.test.Application-androidTest-0 D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\build\generated\res\resValues\androidTest\debug
+com.example.android.bluetoothlegatt.test.Application-mergeDebugAndroidTestResources-1 D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.android.bluetoothlegatt.test.Application-mergeDebugAndroidTestResources-2 D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.android.bluetoothlegatt.test.Application-debugAndroidTest-3 D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources

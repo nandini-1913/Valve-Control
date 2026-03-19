@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_marginLeft="2dp"
+    android:layout_marginRight="2dp"
+    android:layout_marginBottom="2dp"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginRight="5dp"
+        android:background="@drawable/rounded_corner_view"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/serial_number_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="8"
+            android:foregroundGravity="center"
+            android:inputType="number"
+            android:maxLength="10"
+            android:minHeight="48dp"
+            android:text="@string/_2402000001"
+            android:textSize="18sp"
+            tools:ignore="Autofill,LabelFor" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginRight="5dp"
+        android:background="@drawable/rounded_corner_view"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/scm_input"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:ems="8"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:maxLength="7"
+            android:text="@string/_0000000"
+            android:textSize="18sp"
+            tools:ignore="LabelFor" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginRight="5dp"
+        android:background="@drawable/rounded_corner_view"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/rtc_set"
+            android:layout_width="224dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ems="8"
+            android:inputType="datetime"
+            android:textSize="18sp"
+            android:textStyle="normal"
+            tools:ignore="Autofill,LabelFor" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginRight="5dp"
+        android:background="@drawable/rounded_corner_view"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/uplink_Tv"
+            android:layout_width="12dp"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginStart="5dp"
+            android:layout_weight="0.5"
+            android:paddingStart="5dp"
+            android:text="@string/uplink2"
+            android:textSize="18sp"
+            android:textStyle="normal"
+            tools:ignore="RtlSymmetry" />
+
+        <Space
+            android:layout_width="5dp"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/from_Ev"
+            android:layout_width="25dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="0.38"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:maxLength="2"
+            android:text="@string/num11"
+            android:background="@android:drawable/editbox_background_normal"
+            android:layout_gravity="center"
+            tools:ignore="LabelFor" />
+
+        <Space
+            android:layout_width="2dp"
+            android:layout_height="wrap_content" />
+
+        <EditText
+            android:id="@+id/to_Ev"
+            android:layout_width="25dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="1dp"
+            android:layout_weight="0.38"
+            android:importantForAutofill="no"
+            android:inputType="number"
+            android:maxLength="2"
+            android:text="@string/num16"
+            android:background="@android:drawable/editbox_background_normal"
+            android:ems="4"
+            android:layout_gravity="center"
+            tools:ignore="LabelFor" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginRight="5dp"
+        android:background="@drawable/rounded_corner_view"
+        android:orientation="horizontal">
+
+        <Switch
+            android:id="@+id/valve_switch"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="5dp"
+            android:layout_weight="1"
+            android:showText="true"
+            android:text="@string/valve_control"
+            android:textOff="@string/close"
+            android:textOn="@string/open"
+            android:textStyle="normal"
+            android:textSize="14sp"
+            android:thumb="@drawable/switch_btn"
+            tools:ignore="UseSwitchCompatOrMaterialXml" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginRight="5dp"
+        android:background="@drawable/rounded_corner_view">
+
+        <LinearLayout
+            android:id="@+id/scroll_Tv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="5dp"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:layout_marginBottom="10dp"
+                tools:ignore="UselessParent">
+
+                <Switch
+                    android:id="@+id/magnet_switch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:padding="5dp"
+                    android:text="@string/magnet_tamper"
+                    android:showText="true"
+                    android:textOff="@string/off"
+                    android:textOn="@string/on"
+                    android:textStyle="normal"
+                    android:textSize="14sp"
+                    android:thumb="@drawable/switch_btn"
+                    tools:ignore="UseSwitchCompatOrMaterialXml"/>
+
+                <Switch
+                    android:id="@+id/sf_switch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:padding="5dp"
+                    android:text="@string/super_flow"
+                    android:showText="true"
+                    android:textOff="@string/off"
+                    android:textOn="@string/on"
+                    android:textStyle="normal"
+                    android:textSize="14sp"
+                    android:thumb="@drawable/switch_btn"
+                    tools:ignore="UseSwitchCompatOrMaterialXml"/>
+
+                <Switch
+                    android:id="@+id/tilt_switch"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:minHeight="48dp"
+                    android:padding="5dp"
+                    android:text="@string/tilt_function"
+                    android:showText="true"
+                    android:textOff="@string/off"
+                    android:textOn="@string/on"
+                    android:textStyle="normal"
+                    android:textSize="14sp"
+                    android:thumb="@drawable/switch_btn"
+                    tools:ignore="UseSwitchCompatOrMaterialXml"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+
+                    <TextView
+                        android:id="@+id/server_para"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:layout_weight="1"
+                        android:paddingStart="5dp" android:background="@color/blueGray"
+                        android:text="@string/server_parameter"
+                        android:textSize="16sp"
+                        tools:ignore="RtlSymmetry" />
+
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_weight="1"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/ip_set"
+                        android:layout_width="70dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:text="@string/ip"
+                        android:textSize="14sp" />
+
+                    <Space
+                        android:layout_width="20dp"
+                        android:layout_height="wrap_content" />
+
+                    <EditText
+                        android:id="@+id/IP_Ev"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:ems="10"
+                        android:inputType="text"
+                        android:text="2603:1040:a01:2::23"
+                        tools:ignore="Autofill,LabelFor" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="2dp"
+                    android:layout_weight="1"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/port_set"
+                        android:layout_width="70dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:gravity="center|left"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:text="@string/port"
+                        android:textSize="14sp"
+                        tools:ignore="RtlHardcoded" />
+
+                    <Space
+                        android:layout_width="20dp"
+                        android:layout_height="wrap_content" />
+
+                    <EditText
+                        android:id="@+id/PORT_Ev"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:ems="10"
+                        android:text="4100"
+                        android:maxLength="5"
+                        android:layout_gravity="center"
+                        android:inputType="number"
+                        tools:ignore="Autofill,LabelFor" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:layout_marginTop="2dp"
+                    android:layout_weight="1"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:id="@+id/apn_set"
+                        android:layout_width="70dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="20dp"
+                        android:paddingStart="10dp"
+                        android:paddingEnd="10dp"
+                        android:text="@string/apn"
+                        android:textSize="14sp" />
+
+                    <Space
+                        android:layout_width="20dp"
+                        android:layout_height="wrap_content" />
+
+                    <EditText
+                        android:id="@+id/APN_EV"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="2dp"
+                        android:ems="10"
+                        android:text="@string/jioipiot"
+                        android:maxLength="32"
+                        android:inputType="text" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="42dp"
+        android:layout_marginLeft="5dp"
+        android:layout_marginTop="3dp"
+        android:layout_marginRight="5dp"
+        android:background="@drawable/rounded_corner_view"
+        android:orientation="horizontal">
+
+
+        <Button
+            android:id="@+id/button_set"
+            android:layout_width="175dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="@color/blueGray"
+            android:text="BATCH SET" />
+
+        <Space
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1" />
+
+        <Button
+            android:id="@+id/button_read"
+            android:layout_width="175dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:backgroundTint="@color/blueGray"
+            android:text="BATCH READ" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,76 @@
+buildscript {
+    repositories {
+        google()
+        mavenCentral()
+    }
+
+    dependencies {
+        classpath 'com.android.tools.build:gradle:8.11.2'
+    }
+}
+
+
+apply plugin: 'com.android.application'
+
+repositories {
+    google()
+    mavenCentral()
+    maven { url 'https://jitpack.io' }
+}
+
+dependencies {
+
+
+    implementation 'androidx.appcompat:appcompat:1.7.1'
+    implementation 'androidx.legacy:legacy-support-v4:1.0.0'
+    implementation 'androidx.cardview:cardview:1.0.0'
+    implementation 'com.google.android.material:material:1.13.0'
+    implementation 'com.google.android.material:material:1.13.0'
+    implementation 'androidx.activity:activity:1.12.1'
+    implementation 'androidx.constraintlayout:constraintlayout:2.2.1'
+    implementation 'com.google.zxing:core:3.5.4'
+    implementation 'com.journeyapps:zxing-android-embedded:4.3.0'
+    implementation 'com.github.SUPERCILEX:poi-android:3.17'
+
+
+
+
+    // Other dependencies
+}
+
+List<String> dirs = [
+        'main',
+        'common',
+        'template']
+
+android {
+    compileSdk 36
+//replacing by 34
+
+    defaultConfig {
+        minSdk 26  //i changed from 24
+        targetSdk 34
+
+    }
+
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_10    //i replaced with VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_10
+    }
+
+    sourceSets {
+        main {
+            dirs.each { dir ->
+                java.srcDirs "src/${dir}/java"
+                res.srcDirs "src/${dir}/res"
+            }
+        }
+        androidTest.setRoot('tests')
+        androidTest.java.srcDirs = ['tests/src']
+
+    }
+    namespace 'com.example.android.bluetoothlegatt'
+    buildToolsVersion '34.0.0'
+
+}

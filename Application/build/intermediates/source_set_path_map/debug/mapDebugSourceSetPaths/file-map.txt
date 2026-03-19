@@ -1,0 +1,43 @@
+com.example.android.bluetoothlegatt.Application-jetified-tracing-1.2.0-0 C:\Users\dell\.gradle\caches\8.14.3\transforms\175c284dff60d112136ff95bda166917\transformed\jetified-tracing-1.2.0\res
+com.example.android.bluetoothlegatt.Application-jetified-lifecycle-process-2.6.2-1 C:\Users\dell\.gradle\caches\8.14.3\transforms\1da2be6168d5f318c112b0e03680b753\transformed\jetified-lifecycle-process-2.6.2\res
+com.example.android.bluetoothlegatt.Application-fragment-1.5.4-2 C:\Users\dell\.gradle\caches\8.14.3\transforms\20ea9667d59351044290e112be6ab94a\transformed\fragment-1.5.4\res
+com.example.android.bluetoothlegatt.Application-dynamicanimation-1.1.0-3 C:\Users\dell\.gradle\caches\8.14.3\transforms\2b8a91a56aad8c95318caff1145c0075\transformed\dynamicanimation-1.1.0\res
+com.example.android.bluetoothlegatt.Application-media-1.0.0-4 C:\Users\dell\.gradle\caches\8.14.3\transforms\2ef9b93d664dc0ddba7b2cc11e222ab8\transformed\media-1.0.0\res
+com.example.android.bluetoothlegatt.Application-jetified-core-viewtree-1.0.0-5 C:\Users\dell\.gradle\caches\8.14.3\transforms\31b45bcf551e9b4d64330234abdcea00\transformed\jetified-core-viewtree-1.0.0\res
+com.example.android.bluetoothlegatt.Application-jetified-annotation-experimental-1.4.1-6 C:\Users\dell\.gradle\caches\8.14.3\transforms\36a0471415f5146551844dbdd29120d4\transformed\jetified-annotation-experimental-1.4.1\res
+com.example.android.bluetoothlegatt.Application-jetified-emoji2-1.3.0-7 C:\Users\dell\.gradle\caches\8.14.3\transforms\39f89c7d90ce53e873d9f1ba5f214e90\transformed\jetified-emoji2-1.3.0\res
+com.example.android.bluetoothlegatt.Application-jetified-emoji2-views-helper-1.3.0-8 C:\Users\dell\.gradle\caches\8.14.3\transforms\3b48966c0de09daa23e54deb99fd0162\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.example.android.bluetoothlegatt.Application-lifecycle-runtime-2.6.2-9 C:\Users\dell\.gradle\caches\8.14.3\transforms\3fdbdd98c8451f41bcf2c8ec48e13fca\transformed\lifecycle-runtime-2.6.2\res
+com.example.android.bluetoothlegatt.Application-jetified-viewpager2-1.0.0-10 C:\Users\dell\.gradle\caches\8.14.3\transforms\42741fb0147ce930faee240d8ba628a7\transformed\jetified-viewpager2-1.0.0\res
+com.example.android.bluetoothlegatt.Application-jetified-graphics-shapes-release-11 C:\Users\dell\.gradle\caches\8.14.3\transforms\614155af05e6b12587929a46a4702f78\transformed\jetified-graphics-shapes-release\res
+com.example.android.bluetoothlegatt.Application-coordinatorlayout-1.1.0-12 C:\Users\dell\.gradle\caches\8.14.3\transforms\6fe4a06404dc1266d5d109df74331b9c\transformed\coordinatorlayout-1.1.0\res
+com.example.android.bluetoothlegatt.Application-constraintlayout-2.2.1-13 C:\Users\dell\.gradle\caches\8.14.3\transforms\706c481b8f072a3c4d5b4b0dc2ce3fda\transformed\constraintlayout-2.2.1\res
+com.example.android.bluetoothlegatt.Application-jetified-core-ktx-1.16.0-14 C:\Users\dell\.gradle\caches\8.14.3\transforms\7dd8a94c801fe87900a3225cb7ccb729\transformed\jetified-core-ktx-1.16.0\res
+com.example.android.bluetoothlegatt.Application-lifecycle-livedata-2.6.2-15 C:\Users\dell\.gradle\caches\8.14.3\transforms\7e2de21787cd835c55b6b2a2f0640145\transformed\lifecycle-livedata-2.6.2\res
+com.example.android.bluetoothlegatt.Application-jetified-zxing-android-embedded-4.3.0-16 C:\Users\dell\.gradle\caches\8.14.3\transforms\807adacc5b9f6df16d3d75a197bd8e5b\transformed\jetified-zxing-android-embedded-4.3.0\res
+com.example.android.bluetoothlegatt.Application-core-runtime-2.2.0-17 C:\Users\dell\.gradle\caches\8.14.3\transforms\8580a0dc1dcd67471ed470bbb2bde1e0\transformed\core-runtime-2.2.0\res
+com.example.android.bluetoothlegatt.Application-lifecycle-livedata-core-2.6.2-18 C:\Users\dell\.gradle\caches\8.14.3\transforms\871d7a337fc8db709a5f3f88ca346d37\transformed\lifecycle-livedata-core-2.6.2\res
+com.example.android.bluetoothlegatt.Application-jetified-lifecycle-viewmodel-savedstate-2.6.2-19 C:\Users\dell\.gradle\caches\8.14.3\transforms\87bb89af1e63b7d468d0cbdc5ce3561b\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\res
+com.example.android.bluetoothlegatt.Application-jetified-activity-1.12.1-20 C:\Users\dell\.gradle\caches\8.14.3\transforms\8a1f1065eb40f6a028191c224cfcbb92\transformed\jetified-activity-1.12.1\res
+com.example.android.bluetoothlegatt.Application-material-1.13.0-21 C:\Users\dell\.gradle\caches\8.14.3\transforms\8aa99d19b80017d04a115e6673ea22ab\transformed\material-1.13.0\res
+com.example.android.bluetoothlegatt.Application-jetified-appcompat-resources-1.7.1-22 C:\Users\dell\.gradle\caches\8.14.3\transforms\ad043e5c69efa75cc7a89ec3dab67adf\transformed\jetified-appcompat-resources-1.7.1\res
+com.example.android.bluetoothlegatt.Application-recyclerview-1.2.1-23 C:\Users\dell\.gradle\caches\8.14.3\transforms\cad0ec10f97b2861a8b7226dce93c0ba\transformed\recyclerview-1.2.1\res
+com.example.android.bluetoothlegatt.Application-lifecycle-viewmodel-2.6.2-24 C:\Users\dell\.gradle\caches\8.14.3\transforms\d022f9a330b512238a44ab4184470464\transformed\lifecycle-viewmodel-2.6.2\res
+com.example.android.bluetoothlegatt.Application-jetified-savedstate-1.2.1-25 C:\Users\dell\.gradle\caches\8.14.3\transforms\dca1f26a2881bb2713e1bee2fed52d34\transformed\jetified-savedstate-1.2.1\res
+com.example.android.bluetoothlegatt.Application-cardview-1.0.0-26 C:\Users\dell\.gradle\caches\8.14.3\transforms\de5615b8f02f0647abc133bbb9c9b548\transformed\cardview-1.0.0\res
+com.example.android.bluetoothlegatt.Application-transition-1.5.0-27 C:\Users\dell\.gradle\caches\8.14.3\transforms\eeb0e21c8d7b2904815fdb6d10fcc350\transformed\transition-1.5.0\res
+com.example.android.bluetoothlegatt.Application-jetified-startup-runtime-1.1.1-28 C:\Users\dell\.gradle\caches\8.14.3\transforms\f02e1771b6c0d2e6a2649fe458a7c536\transformed\jetified-startup-runtime-1.1.1\res
+com.example.android.bluetoothlegatt.Application-core-1.16.0-29 C:\Users\dell\.gradle\caches\8.14.3\transforms\f0def862293317e36b8d82bc5c10ed2b\transformed\core-1.16.0\res
+com.example.android.bluetoothlegatt.Application-drawerlayout-1.1.1-30 C:\Users\dell\.gradle\caches\8.14.3\transforms\f4ba81746651e8d30bf7e72a3028102d\transformed\drawerlayout-1.1.1\res
+com.example.android.bluetoothlegatt.Application-jetified-navigationevent-31 C:\Users\dell\.gradle\caches\8.14.3\transforms\f995b355d5d0c6222f910d896184c574\transformed\jetified-navigationevent\res
+com.example.android.bluetoothlegatt.Application-appcompat-1.7.1-32 C:\Users\dell\.gradle\caches\8.14.3\transforms\fbd7445b56e5970cce7dffb7ed61f7d9\transformed\appcompat-1.7.1\res
+com.example.android.bluetoothlegatt.Application-jetified-profileinstaller-1.4.0-33 C:\Users\dell\.gradle\caches\8.14.3\transforms\ff7e943dbbf530e45b16cf8b385e0f28\transformed\jetified-profileinstaller-1.4.0\res
+com.example.android.bluetoothlegatt.Application-pngs-34 D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\build\generated\res\pngs\debug
+com.example.android.bluetoothlegatt.Application-resValues-35 D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\build\generated\res\resValues\debug
+com.example.android.bluetoothlegatt.Application-mergeDebugResources-36 D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\build\intermediates\incremental\debug\mergeDebugResources\merged.dir
+com.example.android.bluetoothlegatt.Application-mergeDebugResources-37 D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\build\intermediates\incremental\debug\mergeDebugResources\stripped.dir
+com.example.android.bluetoothlegatt.Application-debug-38 D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.android.bluetoothlegatt.Application-common-39 D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\common\res
+com.example.android.bluetoothlegatt.Application-debug-40 D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\debug\res
+com.example.android.bluetoothlegatt.Application-main-41 D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\main\res
+com.example.android.bluetoothlegatt.Application-template-42 D:\NEW SYSTEM\MANUAL BLE APP\VALVE APP\Application\src\template\res

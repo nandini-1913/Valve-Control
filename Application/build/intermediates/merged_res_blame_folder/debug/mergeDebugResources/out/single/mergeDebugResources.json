@@ -1,0 +1,150 @@
+[
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/drawable_download_icon.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/drawable/download_icon.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/drawable-hdpi_tile.9.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/drawable-hdpi/tile.9.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/drawable_layer_list.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/drawable/layer_list.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/menu_main.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/menu/main.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/drawable_rounded_corner_view.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/drawable/rounded_corner_view.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/drawable-mdpi_ic_launcher.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/drawable-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/layout_gatt_services_characteristics.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/layout/gatt_services_characteristics.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/drawable_switch_btn.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/drawable/switch_btn.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/menu_gatt_services.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/menu/gatt_services.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/drawable-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/drawable-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-xxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-xxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-xxxhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-xxxhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/drawable_back_icon.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/drawable/back_icon.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/layout_actionbar_indeterminate_progress.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/layout/actionbar_indeterminate_progress.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/drawable_scan_image.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/drawable/scan_image.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/drawable_icon_back.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/drawable/icon_back.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/drawable-hdpi_ic_launcher.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/drawable-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-hdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-hdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/layout_debug_window.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/layout/debug_window.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/layout_listitem_device.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/layout/listitem_device.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/layout_activity_new.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/layout/activity_new.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/layout_custom_scanner_layout.xml.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/layout/custom_scanner_layout.xml"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-xhdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-xhdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/drawable-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/drawable-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-mdpi_ic_launcher_foreground.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-mdpi/ic_launcher_foreground.png"
+    },
+    {
+        "merged": "com.example.android.bluetoothlegatt.Application-debug-38:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.android.bluetoothlegatt.Application-main-41:/mipmap-xxxhdpi/ic_launcher.png"
+    }
+]
